@@ -50,34 +50,6 @@
       "category": "network"
     },
     {
-      "name_fa": "تبدیل عکس به متن فارسی (Android OCR)",
-      "name_en": "Android OCR (Persian & Multilingual)",
-      "developer": "Subham Tyagi",
-      "category": "ابزارها",
-      "version": "3.2",
-      "description_fa": "برنامه متن‌باز و آفلاین تبدیل تصاویر و اسناد کاغذی به متن قابل خواندن با صفحه‌خوان TalkBack مبتنی بر موتور Tesseract با پشتیبانی از زبان فارسی و انگلیسی.",
-      "description_en": "Offline open-source Tesseract OCR app for Android supporting Persian and multiple languages to extract readable text from images.",
-      "apk_url": "https://github.com/SubhamTyagi/OCR/releases",
-      "repo_url": "https://github.com/SubhamTyagi/OCR",
-      "id": "android_ocr_persian_multilingual",
-      "version_name": "3.2",
-      "version_code": 1
-    },
-    {
-      "name_fa": "تبدیل گفتار به متن آفلاین (Whisper)",
-      "name_en": "Whisper Offline Speech-to-Text",
-      "developer": "Vilas Nair",
-      "category": "ابزارها",
-      "version": "1.0",
-      "description_fa": "تبدیل دقیق صدا و گفتار به متن به‌صورت کاملاً آفلاین با استفاده از مدل هوش مصنوعی Whisper با پشتیبانی از زبان فارسی و انگلیسی، کاملاً سازگار با صفحه‌خوان.",
-      "description_en": "Offline speech-to-text transcription powered by OpenAI Whisper models supporting Persian and English.",
-      "apk_url": "https://github.com/vilassn/whisper_android/releases",
-      "repo_url": "https://github.com/vilassn/whisper_android",
-      "id": "whisper_offline_speech_to_text",
-      "version_name": "1.0",
-      "version_code": 1
-    },
-    {
       "name_fa": "کتاب‌خوان صوتی لیبررا (Librera Reader)",
       "name_en": "Librera Reader (TTS Book Reader)",
       "developer": "Ivan Ivanenko (Foobnix)",
