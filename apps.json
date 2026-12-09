@@ -58,7 +58,10 @@
       "description_fa": "برنامه متن‌باز و آفلاین تبدیل تصاویر و اسناد کاغذی به متن قابل خواندن با صفحه‌خوان TalkBack مبتنی بر موتور Tesseract با پشتیبانی از زبان فارسی و انگلیسی.",
       "description_en": "Offline open-source Tesseract OCR app for Android supporting Persian and multiple languages to extract readable text from images.",
       "apk_url": "https://github.com/SubhamTyagi/OCR/releases",
-      "repo_url": "https://github.com/SubhamTyagi/OCR"
+      "repo_url": "https://github.com/SubhamTyagi/OCR",
+      "id": "android_ocr_persian_multilingual",
+      "version_name": "3.2",
+      "version_code": 1
     },
     {
       "name_fa": "تبدیل گفتار به متن آفلاین (Whisper)",
@@ -69,7 +72,10 @@
       "description_fa": "تبدیل دقیق صدا و گفتار به متن به‌صورت کاملاً آفلاین با استفاده از مدل هوش مصنوعی Whisper با پشتیبانی از زبان فارسی و انگلیسی، کاملاً سازگار با صفحه‌خوان.",
       "description_en": "Offline speech-to-text transcription powered by OpenAI Whisper models supporting Persian and English.",
       "apk_url": "https://github.com/vilassn/whisper_android/releases",
-      "repo_url": "https://github.com/vilassn/whisper_android"
+      "repo_url": "https://github.com/vilassn/whisper_android",
+      "id": "whisper_offline_speech_to_text",
+      "version_name": "1.0",
+      "version_code": 1
     },
     {
       "name_fa": "کتاب‌خوان صوتی لیبررا (Librera Reader)",
@@ -80,7 +86,10 @@
       "description_fa": "کتاب‌خوان جامع متن‌باز با پشتیبانی کامل از فرمت‌های PDF، EPUB، TXT و DOCX، نمایش صحیح متون فارسی و دارای حالت روخوانی صوتی (TTS) سازگار با TalkBack.",
       "description_en": "Open-source e-book reader supporting PDF, EPUB, TXT, and DOCX with built-in TTS voice reading and TalkBack accessibility.",
       "apk_url": "https://github.com/foobnix/LibreraReader/releases/download/10.2.31/Librera.Fdroid-10.2.31-mupdf-arm64.apk",
-      "repo_url": "https://github.com/foobnix/LibreraReader"
+      "repo_url": "https://github.com/foobnix/LibreraReader",
+      "id": "librera_reader_tts_book_reader",
+      "version_name": "10.2.31",
+      "version_code": 1
     },
     {
       "name_fa": "پخش‌کننده صوتی یوتیوب (NewPipe)",
@@ -91,7 +100,10 @@
       "description_fa": "کلاینت سبک، متن‌باز و بدون تبلیغات یوتیوب با امکان پخش صوتی در پس‌زمینه (Background Audio)، دانلود فایل صوتی و رابط کاربری روان برای صفحه‌خوان TalkBack.",
       "description_en": "Lightweight ad-free YouTube frontend with background audio playback, audio downloads, and smooth TalkBack support.",
       "apk_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
-      "repo_url": "https://github.com/TeamNewPipe/NewPipe"
+      "repo_url": "https://github.com/TeamNewPipe/NewPipe",
+      "id": "newpipe_lightweight_media_player",
+      "version_name": "0.29.3",
+      "version_code": 1
     },
     {
       "name_fa": "مسیریاب آفلاین ایران (Organic Maps)",
@@ -102,7 +114,10 @@
       "description_fa": "نقشه و مسیریاب کاملاً آفلاین و بدون تبلیغات با پوشش کامل نقشه تمام شهرهای ایران، راهنمای صوتی گام‌به‌گام (پیاده و خودرو) و سازگاری عالی با صفحه‌خوان TalkBack.",
       "description_en": "Offline open-source maps and turn-by-turn voice navigation with full Iran map coverage and TalkBack accessibility.",
       "apk_url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
-      "repo_url": "https://github.com/organicmaps/organicmaps"
+      "repo_url": "https://github.com/organicmaps/organicmaps",
+      "id": "organic_maps_offline_gps_voice_navigation",
+      "version_name": "2026.12.02-5-android",
+      "version_code": 1
     }
   ]
 }
