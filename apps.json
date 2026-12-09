@@ -9,7 +9,8 @@
       "description_en": "Ailin Persian Text-to-Speech (TTS) engine for TalkBack and screen readers (Universal build supporting arm64-v8a & armeabi-v7a — Android 8.0+).\nHow to select: Open phone Settings -> Accessibility -> Text-to-speech output and select Ailin TTS.",
       "version_code": 1,
       "version_name": "1.0.0",
-      "apk_url": "https://github.com/seros66/Ailin-TTS/releases/download/v1.0.0/Ailin-1.0.0-android.apk"
+      "apk_url": "https://github.com/seros66/Ailin-TTS/releases/download/v1.0.0/Ailin-1.0.0-android.apk",
+      "category": "tts"
     },
     {
       "id": "com.reecedunn.espeak",
@@ -20,7 +21,8 @@
       "description_en": "Open-source compact text-to-speech engine supporting Persian and many languages",
       "version_code": 20,
       "version_name": "1.52.0",
-      "apk_url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk"
+      "apk_url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk",
+      "category": "tts"
     },
     {
       "id": "ir.mahdiallahyari.avatiny",
@@ -31,7 +33,8 @@
       "description_en": "Tiny-Ava Text-to-Speech engine featuring Parisa and Mana voices for Persian and Maya voice for English, developed by Eng. Mahdi Allahyari.\nFeedback & Support: @Sealibafa",
       "version_code": 210,
       "version_name": "2.1.0",
-      "apk_url": "https://github.com/mallahyari/tiny-ava/releases/download/v2.1.0/tiny-ava-v2.1.0-universal.apk"
+      "apk_url": "https://github.com/mallahyari/tiny-ava/releases/download/v2.1.0/tiny-ava-v2.1.0-universal.apk",
+      "category": "tts"
     },
     {
       "id": "app.hiddify.com",
@@ -42,7 +45,8 @@
       "description_en": "Open-source multi-protocol client with accessible interface",
       "version_code": 20500,
       "version_name": "6.0.0",
-      "apk_url": "https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-universal.apk"
+      "apk_url": "https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-universal.apk",
+      "category": "network"
     }
   ]
 }
