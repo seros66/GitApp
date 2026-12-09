@@ -1,0 +1,59 @@
+{
+  "apps": [
+    {
+      "id": "ir.seros.apgenerator",
+      "name_fa": "AppCraft - ساخت برنامه اندروید",
+      "name_en": "AppCraft - Android App Builder",
+      "developer": "سیروس شکاری (Seros Shekari)",
+      "description_fa": "ساخت اپلیکیشن اندروید از روی کدهای HTML و هوش مصنوعی، کاملاً دسترس‌پذیر",
+      "description_en": "Create Android apps from HTML code and AI, fully accessible",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/seros66/AppCraft/releases/latest/download/app-release.apk"
+    },
+    {
+      "id": "com.reecedunn.espeak",
+      "name_fa": "موتور سخنگوی eSpeak NG",
+      "name_en": "eSpeak NG TTS",
+      "developer": "Reece Dunn (espeak-ng)",
+      "description_fa": "موتور متن‌به‌گفتار سبک و سریع متن‌باز با پشتیبانی از زبان فارسی و ده‌ها زبان دیگر",
+      "description_en": "Open-source compact text-to-speech engine supporting Persian and many languages",
+      "version_code": 20,
+      "version_name": "1.52.0",
+      "apk_url": "https://github.com/espeak-ng/espeak-ng/releases/latest/download/espeak-ng-android.apk"
+    },
+    {
+      "id": "dk.bearware.TeamTalk5",
+      "name_fa": "تیم‌تاک ۵ (TeamTalk 5)",
+      "name_en": "TeamTalk 5",
+      "developer": "BearWare.dk (Bjoern D. Rasmussen)",
+      "description_fa": "نرم‌افزار گفت‌وگوی صوتی و کنفرانس گروهی بسیار محبوب و دسترس‌پذیر برای نابینایان",
+      "description_en": "Accessible audio conferencing and voice chat client widely used by blind users",
+      "version_code": 5150,
+      "version_name": "5.15.3",
+      "apk_url": "https://github.com/BearWare/TeamTalk5/releases/latest/download/TeamTalk5.apk"
+    },
+    {
+      "id": "ir.mahdiallahyari.avatiny",
+      "name_fa": "آوا تاینی (AvaTiny TTS)",
+      "name_en": "AvaTiny Persian TTS",
+      "developer": "مهدی الله‌یاری (Mahdi Allahyari)",
+      "description_fa": "موتور تبدیل متن به گفتار فارسی سبک و سریع مخصوص صفحه‌خوان TalkBack",
+      "description_en": "Lightweight Persian text-to-speech engine optimized for TalkBack",
+      "version_code": 10,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/seros66/GitApp/releases/download/apps-v1/AvaTiny.apk"
+    },
+    {
+      "id": "app.hiddify.com",
+      "name_fa": "هیدیفای (Hiddify)",
+      "name_en": "Hiddify Next",
+      "developer": "Hiddify Team",
+      "description_fa": "کلاینت متن‌باز و دسترس‌پذیر با پشتیبانی از صفحه‌خوان و پروتکل‌های متنوع",
+      "description_en": "Open-source multi-protocol client with accessible interface",
+      "version_code": 20500,
+      "version_name": "2.5.7",
+      "apk_url": "https://github.com/hiddify/hiddify-app/releases/latest/download/Hiddify-Android-universal.apk"
+    }
+  ]
+}
