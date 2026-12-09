@@ -22,7 +22,8 @@
       "version_code": 20,
       "version_name": "1.52.0",
       "apk_url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk",
-      "category": "tts"
+      "category": "tts",
+      "version": "1.52.0"
     },
     {
       "id": "ir.mahdiallahyari.avatiny",
@@ -47,6 +48,61 @@
       "version_name": "6.0.0",
       "apk_url": "https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-universal.apk",
       "category": "network"
+    },
+    {
+      "name_fa": "تبدیل عکس به متن فارسی (Android OCR)",
+      "name_en": "Android OCR (Persian & Multilingual)",
+      "developer": "Subham Tyagi",
+      "category": "ابزارها",
+      "version": "3.2",
+      "description_fa": "برنامه متن‌باز و آفلاین تبدیل تصاویر و اسناد کاغذی به متن قابل خواندن با صفحه‌خوان TalkBack مبتنی بر موتور Tesseract با پشتیبانی از زبان فارسی و انگلیسی.",
+      "description_en": "Offline open-source Tesseract OCR app for Android supporting Persian and multiple languages to extract readable text from images.",
+      "apk_url": "https://github.com/SubhamTyagi/OCR/releases",
+      "repo_url": "https://github.com/SubhamTyagi/OCR"
+    },
+    {
+      "name_fa": "تبدیل گفتار به متن آفلاین (Whisper)",
+      "name_en": "Whisper Offline Speech-to-Text",
+      "developer": "Vilas Nair",
+      "category": "ابزارها",
+      "version": "1.0",
+      "description_fa": "تبدیل دقیق صدا و گفتار به متن به‌صورت کاملاً آفلاین با استفاده از مدل هوش مصنوعی Whisper با پشتیبانی از زبان فارسی و انگلیسی، کاملاً سازگار با صفحه‌خوان.",
+      "description_en": "Offline speech-to-text transcription powered by OpenAI Whisper models supporting Persian and English.",
+      "apk_url": "https://github.com/vilassn/whisper_android/releases",
+      "repo_url": "https://github.com/vilassn/whisper_android"
+    },
+    {
+      "name_fa": "کتاب‌خوان صوتی لیبررا (Librera Reader)",
+      "name_en": "Librera Reader (TTS Book Reader)",
+      "developer": "Ivan Ivanenko (Foobnix)",
+      "category": "آموزش",
+      "version": "10.2.31",
+      "description_fa": "کتاب‌خوان جامع متن‌باز با پشتیبانی کامل از فرمت‌های PDF، EPUB، TXT و DOCX، نمایش صحیح متون فارسی و دارای حالت روخوانی صوتی (TTS) سازگار با TalkBack.",
+      "description_en": "Open-source e-book reader supporting PDF, EPUB, TXT, and DOCX with built-in TTS voice reading and TalkBack accessibility.",
+      "apk_url": "https://github.com/foobnix/LibreraReader/releases/download/10.2.31/Librera.Fdroid-10.2.31-mupdf-arm64.apk",
+      "repo_url": "https://github.com/foobnix/LibreraReader"
+    },
+    {
+      "name_fa": "پخش‌کننده صوتی یوتیوب (NewPipe)",
+      "name_en": "NewPipe (Lightweight Media Player)",
+      "developer": "Team NewPipe",
+      "category": "سرگرمی",
+      "version": "0.29.3",
+      "description_fa": "کلاینت سبک، متن‌باز و بدون تبلیغات یوتیوب با امکان پخش صوتی در پس‌زمینه (Background Audio)، دانلود فایل صوتی و رابط کاربری روان برای صفحه‌خوان TalkBack.",
+      "description_en": "Lightweight ad-free YouTube frontend with background audio playback, audio downloads, and smooth TalkBack support.",
+      "apk_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+      "repo_url": "https://github.com/TeamNewPipe/NewPipe"
+    },
+    {
+      "name_fa": "مسیریاب آفلاین ایران (Organic Maps)",
+      "name_en": "Organic Maps (Offline GPS & Voice Navigation)",
+      "developer": "Organic Maps Team",
+      "category": "ابزارها",
+      "version": "2026.12.02-5-android",
+      "description_fa": "نقشه و مسیریاب کاملاً آفلاین و بدون تبلیغات با پوشش کامل نقشه تمام شهرهای ایران، راهنمای صوتی گام‌به‌گام (پیاده و خودرو) و سازگاری عالی با صفحه‌خوان TalkBack.",
+      "description_en": "Offline open-source maps and turn-by-turn voice navigation with full Iran map coverage and TalkBack accessibility.",
+      "apk_url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
+      "repo_url": "https://github.com/organicmaps/organicmaps"
     }
   ]
 }
