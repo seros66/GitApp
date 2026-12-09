@@ -12,17 +12,6 @@
       "apk_url": "https://github.com/seros66/Ailin-TTS/releases/download/v1.0.0/Ailin-1.0.0-android.apk"
     },
     {
-      "id": "ir.seros.apgenerator",
-      "name_fa": "AppCraft - ساخت برنامه اندروید",
-      "name_en": "AppCraft - Android App Builder",
-      "developer": "سیروس شکاری (Seros Shekari)",
-      "description_fa": "ساخت اپلیکیشن اندروید از روی کدهای HTML و هوش مصنوعی، کاملاً دسترس‌پذیر",
-      "description_en": "Create Android apps from HTML code and AI, fully accessible",
-      "version_code": 1,
-      "version_name": "1.0.0",
-      "apk_url": "https://github.com/seros66/AppCraft/releases/latest/download/app-release.apk"
-    },
-    {
       "id": "com.reecedunn.espeak",
       "name_fa": "موتور سخنگوی eSpeak NG",
       "name_en": "eSpeak NG TTS",
@@ -34,26 +23,15 @@
       "apk_url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk"
     },
     {
-      "id": "dk.bearware.TeamTalk5",
-      "name_fa": "تیم‌تاک ۵ (TeamTalk 5)",
-      "name_en": "TeamTalk 5",
-      "developer": "BearWare.dk (Bjoern D. Rasmussen)",
-      "description_fa": "نرم‌افزار گفت‌وگوی صوتی و کنفرانس گروهی بسیار محبوب و دسترس‌پذیر برای نابینایان",
-      "description_en": "Accessible audio conferencing and voice chat client widely used by blind users",
-      "version_code": 5150,
-      "version_name": "5.15.3",
-      "apk_url": "https://github.com/BearWare/TeamTalk5/releases/latest/download/TeamTalk5.apk"
-    },
-    {
       "id": "ir.mahdiallahyari.avatiny",
-      "name_fa": "آوا تاینی (AvaTiny TTS)",
-      "name_en": "AvaTiny Persian TTS",
-      "developer": "مهدی الله‌یاری (Mahdi Allahyari)",
-      "description_fa": "موتور تبدیل متن به گفتار فارسی سبک و سریع مخصوص صفحه‌خوان TalkBack",
-      "description_en": "Lightweight Persian text-to-speech engine optimized for TalkBack",
-      "version_code": 10,
-      "version_name": "1.0.0",
-      "apk_url": "https://github.com/seros66/GitApp/releases/download/apps-v1/AvaTiny.apk"
+      "name_fa": "آوا تاینی (Tiny-Ava TTS)",
+      "name_en": "Tiny-Ava TTS",
+      "developer": "مهندس مهدی الله‌یاری (Mahdi Allahyari)",
+      "description_fa": "موتور تبدیل متن به گفتار آوا تاینی با صدای پریسا و مانا برای زبان فارسی و مایا برای زبان انگلیسی، منتشرشده توسط مهندس الله‌یاری.\nپشتیبانی و ارسال نظرات: @Sealibafa",
+      "description_en": "Tiny-Ava Text-to-Speech engine featuring Parisa and Mana voices for Persian and Maya voice for English, developed by Eng. Mahdi Allahyari.\nFeedback & Support: @Sealibafa",
+      "version_code": 210,
+      "version_name": "2.1.0",
+      "apk_url": "https://github.com/mallahyari/tiny-ava/releases/download/v2.1.0/tiny-ava-v2.1.0-universal.apk"
     },
     {
       "id": "app.hiddify.com",
